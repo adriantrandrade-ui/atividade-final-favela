@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plataforma dedicada à redução das desigualdades sociais e promoção da equidade">
+    <title>Equidade em Foco | Redução das Desigualdades</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+
+<body>
+    <header class="header-animated">
+        <nav>
+            <div class="logo">
+                Equidade<span class="logo-destaque">Foco</span>
+                <div class="logo-underline"></div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#dados" class="nav-link">Dados Sociais</a></li>
+                <li><a href="#carousel" class="nav-link">Destaques</a></li>
+                <li>
+                    <a href="login.html" class="botao-login">
+                        <span class="login-text">Login</span>
+                        <span class="login-icon">→</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section com animação -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="titulo-linha">Reduzir a desigualdade</span>
+                    <span class="titulo-linha">dentro dos países</span>
+                    <span class="titulo-linha">e entre eles</span>
+                </h1>
+                <p class="hero-subtitle">Conheça como a tecnologia pode ser uma ferramenta de inclusão e transformação social.</p>
+                <a href="lob.html" class="btn-principal">
+                    <span>Ver ferramentas</span>
+                    <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+            <div class="hero-decoration">
+                <div class="circle circle-1"></div>
+                <div class="circle circle-2"></div>
+                <div class="circle circle-3"></div>
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section id="sobre" class="sobre-section">
+            <div class="container">
+                <h2 class="section-title">Nossa Missão</h2>
+                <p class="sobre-text">Trabalhamos para promover a equidade e reduzir desigualdades através da tecnologia, educação e ação social transformadora.</p>
+            </div>
+        </section>
+
+        <!-- Cards com efeito hover -->
+        <section id="dados" class="cards-container">
+            <div class="container">
+                <h2 class="section-title">Pilares da Transformação</h2>
+                
+                <div class="cards-grid">
+                    <article class="card card-animado">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h3>Inclusão Social</h3>
+                        </div>
+                        <p class="card-description">Empoderar e promover a inclusão social, econômica e política de todos, independentemente da idade, gênero ou deficiência.</p>
+                        <div class="card-image-wrapper">
+                            <img class="card-image" 
+                                 src="Fotos-EBC-scaled.jpg"
+                                 alt="Pessoas diversas em ambiente de inclusão social" 
+                                 loading="lazy">
+                        </div>
+                        <div class="card-overlay"></div>
+                    </article>
+
+                    <article class="card card-animado">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h3>Igualdade de Oportunidades</h3>
+                        </div>
+                        <p class="card-description">Garantir a igualdade de oportunidades e reduzir as desigualdades de resultados, eliminando leis e práticas discriminatórias.</p>
+                        <div class="card-image-wrapper">
+                            <img class="card-image" 
+                                 src="Bolsonaro-deve-fechar-2022-com-mais-da-metade-dos-brasileiros-na-pobreza-780x443.jpeg"
+                                 alt="Representação da luta pela igualdade de oportunidades" 
+                                 loading="lazy">
+                        </div>
+                        <div class="card-overlay"></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Carousel Futurista -->
+        <section id="carousel" class="carousel-section">
+            <div class="container">
+                <h2 class="section-title">Destaques em Ação</h2>
+                
+                <div class="carousel-wrapper">
+                    <div class="carousel" id="mainCarousel">
+                        <!-- Item 1 -->
+                        <div class="carousel-item active">
+                            <article class="card-futuristic">
+                                <div class="card-glow"></div>
+                                <div class="card-content">
+                                    <h3>Inclusão Social</h3>
+                                    <p>Empoderar e promover a inclusão de todos, independente de idade, gênero ou deficiência.</p>
+                                    <img src="Fotos-EBC-scaled.jpg" alt="Inclusão social em prática" loading="lazy">
+                                </div>
+                            </article>
+                        </div>
+                        
+                        <!-- Item 2 -->
+                        <div class="carousel-item">
+                            <article class="card-futuristic">
+                                <div class="card-glow"></div>
+                                <div class="card-content">
+                                    <h3>Igualdade de Oportunidades</h3>
+                                    <p>Reduzir as desigualdades eliminando leis e práticas discriminatórias.</p>
+                                    <img src="Bolsonaro-deve-fechar-2022-com-mais-da-metade-dos-brasileiros-na-pobreza-780x443.jpeg" alt="Mobilização pela igualdade" loading="lazy">
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    
+                    <!-- Controles -->
+                    <button class="carousel-control prev" onclick="moveSlide(-1)" aria-label="Slide anterior">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <button class="carousel-control next" onclick="moveSlide(1)" aria-label="Próximo slide">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+
+                    <!-- Indicadores -->
+                    <div class="carousel-indicators">
+                        <button class="indicator active" onclick="goToSlide(0)" aria-label="Ir para slide 1"></button>
+                        <button class="indicator" onclick="goToSlide(1)" aria-label="Ir para slide 2"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">Equidade<span>Foco</span></div>
+                    <p>&copy; 2026 Equidade em Foco</p>
+                    <p>Projeto Desenvolvido para Impacto Social</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#sobre">Sobre</a>
+                    <a href="#dados">Dados</a>
+                    <a href="login.html">Login</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="moviment.js"></script>
+</body>
+
+</html>
